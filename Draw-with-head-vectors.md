@@ -1,1 +1,0 @@
-# Drawing linear arrangements with head vectors
