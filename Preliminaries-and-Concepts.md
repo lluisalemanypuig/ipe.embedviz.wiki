@@ -25,6 +25,8 @@ Simply enough, by `Edge list` we refer to the list of pairs of connected edges i
 (3) {1,2}, {2,3}, {3,4}, {4,1}
 ```
 
+In this Ipelet, you can write an edge list as a sequence of integer numbers separated by an arbitrary amount of spaces, commas, and even by the character `|`. The Ipelet will get rid of those for you.
+
 # Linear arrangement and inverse linear arrangement
 
 Informally, a linear arrangement describes the position of each vertex of a graph along a horizontal line. In more formal words, a linear arrangement is a function that maps every vertex to a natural number. For example, with the following linear arrangement
@@ -49,3 +51,16 @@ position | vertex
        3 - 2
        4 - 1
 ```
+
+# The Ipelet dialog
+
+In the main dialog you will find all the relevant text boxes to input your data. Each box is labelled with the type of information you need to input in that box. However, there are constraints on how to input the data:
+
+- You have to specify at least a head vector or an edge list,
+- You cannot input both head vector and edge list,
+- There is no need to specify a linear arrangement or an inverse linear arrangement: if neither is given then the identity arrangement and inverse arrangement are used,
+- When both arrangement and inverse arrangement are given, one has to be the inverse of the other.
+
+This is the dialog of the ipelet.
+
+[[https://github.com/lluisalemanypuig/ipe.embedviz/blob/master/figures/main_dialog.png]]
