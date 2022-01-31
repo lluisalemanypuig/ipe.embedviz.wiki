@@ -14,6 +14,33 @@ This is the dialog of the ipelet.
 
 [[https://github.com/lluisalemanypuig/ipe.embedviz/blob/master/figures/main-dialog.png]]
 
+# Installing the ipelet in Ubuntu
+
+In order to install this ipelet, first download it
+```
+$ git clone https://github.com/lluisalemanypuig/ipe.embedviz.git
+```
+
+Now, make sure that the directory `~/.ipe/` exists. This directory is the one that contains custom (or other people's) ipelets, custom styles, ...
+- If `~/.ipe/` directory exists, issue the commands
+    ```
+    $ cd ipe.embedviz/
+    $ ./install.sh
+    ```
+- If `~/.ipe/` does not exist, locate the directory in which to install the ipelets. To do so
+    1. Open Ipe
+    2. Open the dialog `Help` > `Show configuration`
+    3. You should be able to locate the ipelet directory under the item `Ipelets`.
+    4. Copy all the LUA files (extension `.lua`) inside the directory found in Step 3.
+
+# Updating the Ipelet
+
+You should periodically run the command
+```
+$ git pull origin master
+```
+in order to update the ipelet with the latest changes. After every update, "re-install" the ipelet as explained above.
+
 # Using the ipelet
 
 First, you should familiarise yourself with the main concepts relating to graphs that Ipe uses and what information is needed for the Ipelet to draw them. For this, read the [preliminaries](1.-Preliminaries-and-Concepts). Once you've gone through the preliminaries, or if you are already familiar with the concepts, go on to read the [drawing linear arrangements](2.-Drawing-linear-arrangements) section. After this, you are ready to move on to read how to [draw circular arrangements](3.-Drawing-circular-arrangements). Finally, you can also complement your reading by learning how to [draw bipartite arrangements](4.-Drawing-bipartite-arrangements).
